@@ -1,4 +1,4 @@
-# YATB!
+# YATB WIKI
 
 Here you will find detailed information about the different strategies used by the bot.
 
